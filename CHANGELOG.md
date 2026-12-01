@@ -1,3 +1,9 @@
+## [2.0.1](https://github.com/HarryStevens/scraperama/compare/v2.0.0...v2.0.1) (2026-12-01)
+
+### Bug Fixes
+
+* use named cheerio import for compatibility with cheerio 1.x ([79223b9](https://github.com/HarryStevens/scraperama/commit/79223b9edfe4e4b442d79bb107d560ed1cc7ec43))
+
 ## [2.0.0](https://github.com/HarryStevens/scraperama/compare/v1.2.0...v2.0.0) (2026-03-04)
 
 ### ⚠ BREAKING CHANGES
